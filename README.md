@@ -69,3 +69,9 @@ npm run dev   # http://localhost:5183
 - Battery/temperature sensors depend on what `psutil` can read from the host
   (`/sys/class/power_supply`, `/sys/class/hwmon` on Linux). On a desktop or a
   VM without exposed sensors, those cards just report "not detected".
+
+## Some of the cool pictures of my sytem :)
+<img width="1730" height="1004" alt="Screenshot from 2026-07-14 15-44-48" src="https://github.com/user-attachments/assets/efca8b70-3e4e-4c68-9d61-576d837afe65" />
+<img width="1763" height="1015" alt="Screenshot from 2026-07-14 15-44-53" src="https://github.com/user-attachments/assets/514a252f-9b37-432f-85e7-0946e82ba536" />
+<img width="1776" height="1013" alt="Screenshot from 2026-07-14 15-44-59" src="https://github.com/user-attachments/assets/d15acd4e-b92a-4e85-9db1-876d18923d9b" />
+
